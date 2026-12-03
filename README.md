@@ -20,3 +20,11 @@ supabase db push
 
 Vorher in `20261203090000_profiles.sql` `__FIREBASE_PROJECT_ID__` durch die Firebase-Projekt-ID ersetzen.
 Die Orbit-Migration wird im Orbit-Repo mit PGlite getestet (`npm test`).
+
+## Projekt
+
+- Supabase: `ellotxqcmifycogifqth` (Open360, eu-central-1 / Frankfurt), URL `https://ellotxqcmifycogifqth.supabase.co`
+- Firebase: `open360-andrerer` – in Supabase als Third-Party Auth eingetragen (Management API,
+  `config push` übernimmt diesen Teil von `config.jsonc` nicht)
+- CLI immer mit Projektwurzel `C:\open360` aufrufen: `supabase db push --remote --workdir C:/open360`
+- Datenbank-Passwort nur lokal in `.env.local` (nicht im Repo)

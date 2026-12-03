@@ -14,7 +14,7 @@ returns text
 language sql
 immutable
 set search_path = ''
-as $$ select '__FIREBASE_PROJECT_ID__'::text $$;
+as $$ select 'open360-andrerer'::text $$;
 
 -- Die Firebase-UID des aktuellen Aufrufs – nur, wenn das Token von unserem Firebase-Projekt stammt.
 create or replace function public.firebase_uid()
