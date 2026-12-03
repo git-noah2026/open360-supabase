@@ -1,0 +1,6 @@
+# Supabase CLI – lokale Hilfsdateien und Geheimnisse
+.temp/
+.branches/
+.env
+.env.*
+*.local
